@@ -1,0 +1,51 @@
+{
+  "_aviso": "Valores com status 'assumido' sao padroes comuns de mercado e NAO foram confirmados com a grafica. Substitua pelos gabaritos oficiais antes de usar em producao. Valores com status 'definir' precisam ser preenchidos.",
+  "_versao": "0.2.0",
+  "sangria_mm": 3.0,
+  "_sangria_status": "assumido",
+  "margem_segura_mm": 3.0,
+  "_margem_status": "assumido",
+  "ppi_minimo": 300,
+  "ppi_critico": 150,
+  "tolerancia_medida_mm": 0.2,
+  "tolerancia_proporcao": 0.005,
+  "marcas": {
+    "offset_mm": 3.0,
+    "comprimento_mm": 5.0,
+    "espessura_pt": 0.25,
+    "area_extra_mm": 10.0
+  },
+  "cor": {
+    "_status": "assumido",
+    "saida": "cmyk",
+    "icc_cmyk": null,
+    "_icc_nota": "Perfil CMYK da grafica (.icc). Caminho absoluto ou relativo a esta pasta de perfis; ex.: ../icc/ISOcoated_v2_eci.icc. Sem ele a arte sai em RGB e o relatorio avisa.",
+    "intencao": "relativa",
+    "tac_maximo": 330,
+    "_tac_nota": "330% e o limite de ISO Coated v2 (ECI); 300% para a versao 300. Confirmar com a grafica."
+  },
+  "produtos": {
+    "cartao_visita": {
+      "largura_mm": 90,
+      "altura_mm": 50,
+      "status": "assumido"
+    },
+    "timbrado_a4": {
+      "largura_mm": 210,
+      "altura_mm": 297,
+      "status": "assumido"
+    },
+    "envelope": {
+      "largura_mm": null,
+      "altura_mm": null,
+      "status": "definir",
+      "_nota": "Envelope e pasta tem faca (gabarito de corte e vinco). Informar a medida aberta do gabarito da grafica."
+    },
+    "pasta": {
+      "largura_mm": null,
+      "altura_mm": null,
+      "status": "definir",
+      "_nota": "Medida aberta com orelhas e lombada, conforme faca da grafica."
+    }
+  }
+}

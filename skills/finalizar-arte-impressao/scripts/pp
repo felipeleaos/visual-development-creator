@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Atalho do arte-para-grafica. Funciona no Git Bash (Windows), no Linux da nuvem do app e no macOS.
+# Uso: pp medidas|finalizar|preflight|conferir-dados [argumentos]
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PY="${ARTE_PY:-}"
+if [ -z "$PY" ]; then
+  for c in "$USERPROFILE/.venvs/arte-grafica/Scripts/python.exe" "$HOME/.venvs/arte-grafica/Scripts/python.exe" "$HOME/.venvs/arte-grafica/bin/python"; do
+    if [ -n "$c" ] && [ -f "$c" ]; then PY="$c"; break; fi
+  done
+fi
+if [ -z "$PY" ]; then
+  if command -v python3 >/dev/null 2>&1; then PY=python3; else PY=python; fi
+fi
+cmd="${1:-}"; shift || true
+case "$cmd" in
+  medidas)        exec "$PY" "$DIR/pp_medidas.py" "$@" ;;
+  finalizar)      exec "$PY" "$DIR/pp_finalizar.py" "$@" ;;
+  preflight)      exec "$PY" "$DIR/pp_preflight.py" "$@" ;;
+  conferir-dados) exec "$PY" "$DIR/pp_conferir_dados.py" "$@" ;;
+  diagnostico)    exec "$PY" "$DIR/pp_diagnostico.py" "$@" ;;
+  *) echo "Uso: pp medidas|finalizar|preflight|conferir-dados|diagnostico [argumentos]"; exit 1 ;;
+esac

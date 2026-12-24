@@ -1,0 +1,49 @@
+{
+  "name": "vdc-visual-development-creator",
+  "owner": {
+    "name": "felipeleaos"
+  },
+  "metadata": {
+    "description": "VDC: vector art with Inkscape, website audits (Lighthouse, axe-core, Playwright), UI design with skills from Anthropic and ECC, and print-ready PDF. For Claude Code and Codex."
+  },
+  "plugins": [
+    {
+      "name": "vdc",
+      "source": "./",
+      "description": "Visual Development Creator (VDC): arte vetorial no Inkscape, auditoria de sites, design de telas com skills de Anthropic, ECC e Ahmed Raza, e PDF para gráfica",
+      "keywords": [
+        "inkscape",
+        "svg",
+        "vector-graphics",
+        "ui-design",
+        "design-system",
+        "web-audit",
+        "accessibility",
+        "lighthouse",
+        "playwright",
+        "print",
+        "cmyk",
+        "preflight"
+      ]
+    },
+    {
+      "name": "impeccable",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin",
+        "sha": "58fa66eaad7bd67fb51aa1dc0ad2161d1e4d1f4c"
+      },
+      "description": "De terceiros: Impeccable, de Paul Bakaus (Apache-2.0), direto do autor. Roda hooks sozinho e baixa um programa próprio"
+    },
+    {
+      "name": "logo-design",
+      "source": {
+        "source": "github",
+        "repo": "kaankiziltug/logo-design-skill",
+        "sha": "9e92d677c1c4b971c13f492d62d81a3de7d27442"
+      },
+      "description": "De terceiros: logo-design, de kaankiziltug (MIT), direto do autor. Traz logos de marcas registradas como referência"
+    }
+  ]
+}

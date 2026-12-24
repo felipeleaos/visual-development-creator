@@ -1,0 +1,2 @@
+Coloque aqui o perfil CMYK da grafica (ex.: ISOcoated_v2_eci.icc).
+O arquivo nao vem no plugin por questao de licenca.

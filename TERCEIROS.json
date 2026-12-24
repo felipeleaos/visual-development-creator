@@ -1,0 +1,68 @@
+{
+  "fontes": [
+    {
+      "origem": "https://github.com/anthropics/knowledge-work-plugins",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "autor": "Anthropic",
+      "licenca": "Apache-2.0",
+      "itens": [
+        "skills/accessibility-review",
+        "skills/design-critique",
+        "skills/design-handoff",
+        "skills/design-system",
+        "skills/research-synthesis",
+        "skills/user-research",
+        "skills/ux-copy",
+        "CONNECTORS.md"
+      ]
+    },
+    {
+      "origem": "https://github.com/affaan-m/ecc",
+      "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "autor": "Affaan Mustafa",
+      "licenca": "MIT",
+      "itens": [
+        "skills/make-interfaces-feel-better",
+        "skills/motion-foundations",
+        "skills/frontend-a11y",
+        "skills/react-native-patterns"
+      ]
+    },
+    {
+      "origem": "https://github.com/ahmedraza28/image-generation-skill",
+      "commit": "721c3faf6655edf01ab4dc50f6bbbd089bbf69f8",
+      "autor": "Ahmed Raza",
+      "licenca": "MIT",
+      "itens": [
+        "skills/image-generation"
+      ]
+    }
+  ],
+  "arquivos": {
+    "skills/accessibility-review/LICENSE-DO-AUTOR.txt": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
+    "skills/accessibility-review/SKILL.md": "ef42982af0d51238dda2ab16d08626712891bdd41864876c32d1e7b13fb3124f",
+    "skills/design-critique/LICENSE-DO-AUTOR.txt": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
+    "skills/design-critique/SKILL.md": "3a4f260eb9f60b431782bf6d90f22afb480c0c67860267a032df58a3e1bd19cd",
+    "skills/design-handoff/LICENSE-DO-AUTOR.txt": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
+    "skills/design-handoff/SKILL.md": "38f1efc807928030654218443ad07f6a37ac82de6b4d627a03113a3568d787b7",
+    "skills/design-system/LICENSE-DO-AUTOR.txt": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
+    "skills/design-system/SKILL.md": "fb31bd0144c43955106f01927126ae9fd2d4148be44c8d5887b3391f40c31445",
+    "skills/research-synthesis/LICENSE-DO-AUTOR.txt": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
+    "skills/research-synthesis/SKILL.md": "40048615dc81fc8b9b06104769498214d61a35ae4518a0995a12bbbd0ab945a1",
+    "skills/user-research/LICENSE-DO-AUTOR.txt": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
+    "skills/user-research/SKILL.md": "fa18fc13d0f44aa869102962ef9466417ade726d659465195a40fbcf08cee156",
+    "skills/ux-copy/LICENSE-DO-AUTOR.txt": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
+    "skills/ux-copy/SKILL.md": "d46a00a62ec637e9ca9d5f7823ea3e0a4ec26dffc53bb5035f59b48ebfcdcde7",
+    "CONNECTORS.md": "242e232bb37b2bd5778d2e88db7edb53a6100819a8f037d786a3e1a55b4d141f",
+    "skills/make-interfaces-feel-better/LICENSE-DO-AUTOR.txt": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
+    "skills/make-interfaces-feel-better/SKILL.md": "aff91aef917cba9c65681ae77197cee93ce9b697ee8916ea684ef8537c99fb52",
+    "skills/motion-foundations/LICENSE-DO-AUTOR.txt": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
+    "skills/motion-foundations/SKILL.md": "ac0dd6de088e8cf2bff57230b365469e893c5f3a9578815a7f113689d0401972",
+    "skills/frontend-a11y/LICENSE-DO-AUTOR.txt": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
+    "skills/frontend-a11y/SKILL.md": "e00991a3f4d47fcf1529dd74a080afcf46137dc5061e70dc6e3da7b27f2ae3f3",
+    "skills/react-native-patterns/LICENSE-DO-AUTOR.txt": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
+    "skills/react-native-patterns/SKILL.md": "caf04da7ea1f20213b010f24dc19a8a20f1939c928156caa2f0482f26c31b12b",
+    "skills/image-generation/LICENSE-DO-AUTOR.txt": "560fefb67365dc7e2db9e7a0bb2f2c976eaa0da0644d151cef965a8070ca3f7b",
+    "skills/image-generation/SKILL.md": "70b8782d2897600a5da332e5e163ad2a03e2f26d361236ba064f2039fd32e8f0"
+  }
+}

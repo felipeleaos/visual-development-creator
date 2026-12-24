@@ -1,0 +1,1 @@
+Opcional. Coloque aqui por.traineddata e eng.traineddata de github.com/tesseract-ocr/tessdata_fast (Apache-2.0), ou instale os idiomas no Tesseract do sistema.

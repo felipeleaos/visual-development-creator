@@ -1,0 +1,26 @@
+{
+  "name": "vdc",
+  "version": "0.0.1",
+  "description": "Visual Development Creator (VDC): arte vetorial no Inkscape, auditoria de sites, design de telas com skills de Anthropic, ECC e Ahmed Raza, e PDF para gráfica",
+  "author": {
+    "name": "felipeleaos"
+  },
+  "license": "MIT",
+  "keywords": [
+    "inkscape",
+    "svg",
+    "vector-graphics",
+    "ui-design",
+    "design-system",
+    "web-audit",
+    "accessibility",
+    "lighthouse",
+    "playwright",
+    "print",
+    "cmyk",
+    "preflight"
+  ],
+  "homepage": "https://github.com/felipeleaos/vdc-visual-development-creator",
+  "repository": "https://github.com/felipeleaos/vdc-visual-development-creator",
+  "displayName": "Visual Development Creator"
+}
